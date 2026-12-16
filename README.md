@@ -70,6 +70,7 @@ Measured on the project this tool was born from: a private family photo archive 
 - **Coding behaviour rules** adapted from two well-known MIT-licensed works:
   - [**Ponytail**](https://github.com/DietrichGebert/ponytail): the lazy senior developer; the smallest complete change, a six-step ladder (does it need to exist? already in the repo? built in? …), never cut validation or security, `shortcut:` markers, `lite` / `ultra` levels.
   - [**Karpathy-inspired guidelines**](https://github.com/forrestchang/andrej-karpathy-skills) by Forrest Chang: think before coding, simplicity first, surgical changes (every changed line traces to the request), goal-driven plans (`1. … → verify: …`).
+- **An honest-opinion red line in every skill:** when you ask for its opinion, Claude gives it plainly and neutrally, and agrees only when it actually thinks you are right.
 - **Your red lines and decisions**, in your words.
 - **A living map** that the same commit keeps up to date, and an audit to catch what slips.
 
@@ -153,7 +154,7 @@ Made by [@7ji0](https://github.com/7ji0). MIT licensed: see [LICENSE](LICENSE).
 
 **أرقام حقيقية من مشروع واحد:** في أرشيف صور عائلي على Cloudflare Workers، نزل ما يُحمَّل في بداية كل جلسة من ٣٧ كيلوبايت إلى ١٤٫٦، والجلسة المعتادة إلى نحو ١٧–٢١ كيلوبايت (تقدير)، وكشفت أول مراجعة ستة أخطاء لم ينتبه لها أحد: ثلاثة أشياء حُذفت من الكود وبقيت في المهارة، وتكرار، وميزتان غائبتان.
 
-**بداخلها:** قواعد قراءة تقلل التوكنز، وقواعد سلوك برمجي مقتبسة من **Ponytail** ومن **إرشادات مستوحاة من Karpathy** (كلتاهما برخصة MIT)، وخطوطك الحمراء بكلماتك.
+**بداخلها:** قواعد قراءة تقلل التوكنز، وقواعد سلوك برمجي مقتبسة من **Ponytail** ومن **إرشادات مستوحاة من Karpathy** (كلتاهما برخصة MIT)، وخط أحمر ثابت في كل مهارة: إذا طلبت رأي Claude قاله بصراحة وحياد، ولا يوافقك إلا إن كان هذا رأيه فعلًا، ثم خطوطك الحمراء بكلماتك.
 
 **الخصوصية أولًا:** في المستودع الخاص تُحفظ المراجع داخله مع الكود. وفي المستودع العام لا يُكتب فيه شيء إطلاقًا، وتبقى المراجع داخل المهارة نفسها.
 

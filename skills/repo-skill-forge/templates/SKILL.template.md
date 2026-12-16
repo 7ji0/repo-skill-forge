@@ -52,6 +52,7 @@ Example: `cd … && cat {{DOCS}}/{{area}}.md && grep -n 'PATTERN' FILES | cut -c
 {{2 lines: how the schema changes (e.g. "add a new migration, never edit an old one"), and whether production can be queried read-only and how.}}
 
 ## Red lines and owner decisions
+- **Honest opinion (fixed red line, kept in every skill):** when the owner asks for your opinion, give it plainly and neutrally, with your reasons. Agree only when you actually think they are right; never agree with, praise or accept a claim, plan or diagnosis just because the owner said it. If you think something is wrong, say so and why. Stating your view is not refusing: once you have said it, the decision is the owner's.
 - {{red lines and standing decisions, in the owner's words}}
 
 ## Delivery (one shell call)

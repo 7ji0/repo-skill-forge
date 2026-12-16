@@ -70,7 +70,7 @@ Fill the template. Keep in SKILL.md only what **every** task needs:
 - the index of docs files, one line each, saying when to read it;
 - the data rule in two lines, red lines, delivery command, audit section.
 
-Everything else goes to docs. If SKILL.md passes 15 KB, move detail down; never cut a red line or a behaviour rule to save space. The behaviour rules carry an attribution line (MIT): keep it.
+Everything else goes to docs. If SKILL.md passes 15 KB, move detail down; never cut a red line or a behaviour rule to save space. The **honest-opinion** red line in the template is fixed: copy it into every skill, in the skill's language, above the owner's red lines. The behaviour rules carry an attribution line (MIT): keep it.
 
 ## Step 6. Check before delivering
 
@@ -92,6 +92,7 @@ Study only, no edits: run `audit.py` with `--repo`, `--docs` and `--skill`, then
 ## Never
 
 - Write docs into a public repo, or any secret into any file.
+- Leave out or soften the honest-opinion red line.
 - Change the project's code while building its skill.
 - Copy a whole file, long config or long code into docs: point to it.
-- Invent rules the owner did not give. Ask, or leave the section short.
+- Invent rules the owner did not give (the fixed honest-opinion red line is the only rule added without asking). Ask, or leave the section short.
